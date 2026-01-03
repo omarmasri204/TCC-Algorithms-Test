@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|c:\\users\\administrator\\desktop\\algorithmstest\\algorithmstest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|solutionrelative:algorithmstest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|c:\\users\\administrator\\desktop\\algorithmstest\\algorithmstest\\extramarksstudenttree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|solutionrelative:algorithmstest\\extramarksstudenttree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|c:\\users\\administrator\\desktop\\algorithmstest\\algorithmstest\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|solutionrelative:algorithmstest\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|c:\\users\\administrator\\desktop\\algorithmstest\\algorithmstest\\doublylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6237F05-A4E2-45AA-68D2-9185005132AC}|AlgorithmsTest\\AlgorithmsTest.csproj|solutionrelative:algorithmstest\\doublylinkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExtraMarksStudentTree.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\ExtraMarksStudentTree.cs",
+              "RelativeDocumentMoniker": "AlgorithmsTest\\ExtraMarksStudentTree.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\ExtraMarksStudentTree.cs",
+              "RelativeToolTip": "AlgorithmsTest\\ExtraMarksStudentTree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T16:14:37.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\Student.cs",
+              "RelativeDocumentMoniker": "AlgorithmsTest\\Student.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\Student.cs",
+              "RelativeToolTip": "AlgorithmsTest\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T16:12:00.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoublyLinkedList.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\DoublyLinkedList.cs",
+              "RelativeDocumentMoniker": "AlgorithmsTest\\DoublyLinkedList.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\DoublyLinkedList.cs",
+              "RelativeToolTip": "AlgorithmsTest\\DoublyLinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T16:08:58.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\Program.cs",
+              "RelativeDocumentMoniker": "AlgorithmsTest\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\AlgorithmsTest\\AlgorithmsTest\\Program.cs",
+              "RelativeToolTip": "AlgorithmsTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T15:59:32.828Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
